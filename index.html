@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10231d" />
+  <meta name="description" content="NK Restaurant smart QR menu and ordering system" />
+  <title>NK Restaurant | Smart Dining</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar"><div class="brand"><span class="brand-mark">NK</span><span><b>NK</b><small>RESTAURANT</small></span></div><div class="top-actions"><span class="table-pill" id="tableLabel">Table 01</span><button class="icon-btn" id="adminToggle" aria-label="Admin dashboard">⚙</button></div></div>
+  <main id="customerView">
+    <section class="hero"><div class="hero-copy"><span class="eyebrow">FRESH • LOCAL • MADE WITH CARE</span><h1>Good food.<br><em>Good moments.</em></h1><p>Explore our menu and order right from your table.</p><div class="hero-meta"><span>✦ Freshly prepared</span><span>✦ Served with care</span></div></div><div class="hero-art"><div class="plate">🍽️</div><span class="art-tag">MADE FOR YOU</span></div></section>
+    <section class="service-strip"><button data-service="waiter"><span>🔔</span><b>Call waiter</b><small>Need assistance?</small></button><button data-service="water"><span>💧</span><b>Water</b><small>Request water</small></button><button data-service="bill"><span>🧾</span><b>Request bill</b><small>Ready to pay?</small></button><button data-service="manager"><span>🙋</span><b>Manager</b><small>Speak to manager</small></button></section>
+    <section class="menu-section"><div class="section-heading"><div><span class="eyebrow">OUR KITCHEN</span><h2>Explore the menu</h2></div><button class="text-btn" id="viewCart">View cart <span id="cartCount">0</span></button></div>
+      <label class="search"><span>⌕</span><input id="searchInput" placeholder="Search dishes, ingredients..." /></label>
+      <nav class="categories" id="categories"></nav><div class="menu-grid" id="menuGrid"></div>
+    </section>
+    <section class="footer-note"><b>NK Restaurant</b><span>Thank you for dining with us ♡</span><small>All prices are in INR. Please inform our team about any food allergies.</small></section>
+  </main>
+  <main id="adminView" class="hidden">
+    <section class="admin-head"><div><span class="eyebrow">NK RESTAURANT • CONTROL CENTRE</span><h1>Operations dashboard</h1><p>Manage orders, menu and table service.</p></div><button class="secondary-btn" id="backToMenu">← Customer view</button></section>
+    <div class="stats" id="stats"></div>
+    <div class="admin-tabs"><button class="active" data-tab="orders">Orders & requests</button><button data-tab="menu">Menu manager</button><button data-tab="tables">Tables & QR</button></div>
+    <section id="adminContent"></section>
+  </main>
+  <div class="cart-drawer hidden" id="cartDrawer"><div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h2>Your order</h2></div><button class="close-btn" id="closeCart">✕</button></div><div id="cartItems"></div><div class="cart-bottom"><div class="total-row"><span>Subtotal</span><b id="cartTotal">₹0</b></div><p class="muted">Taxes or service charges, if applicable, will be confirmed on your bill.</p><button class="primary-btn" id="placeOrder">Place order <span>→</span></button></div></div>
+  <div class="overlay hidden" id="overlay"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
